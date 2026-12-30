@@ -23,7 +23,11 @@ Google Play may make order information such as the item, order number, payment s
 
 Amazon Appstore edition for Fire tablets
 
-The current Fire build does not offer in-app checkout or use Google Play Billing. The Amazon Appstore may process information about your account, device, downloads and updates under Amazon’s Privacy Notice (https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ). Ball Spree does not transfer Google Play purchases to Amazon.
+In Fire builds with in-app purchases, Amazon handles checkout for optional packs. The game uses the Amazon Appstore SDK to request prices, check ownership when the game opens or resumes, restore purchases and confirm delivery to Amazon. The game can check ownership even if you do not open the pack gallery.
+
+Ball Spree uses an Amazon user ID, product ID, purchase status, request ID and receipt ID for these checks. It keeps the account and purchase information needed for offline access and pending transactions in private app storage. A change of Amazon account clears the previous account’s local access. Pending purchases stay locked. Refunds can remove access. To restore a purchase, use the same Amazon account.
+
+Amazon handles payment details and may process information about your account, device, purchases, downloads and updates under Amazon’s Privacy Notice (https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ). Ball Spree does not receive your full card number or transfer purchases between stores.
 
 Storage, security and deletion
 
